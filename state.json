@@ -3,8 +3,8 @@
  "sources": {
   "simplify": {
    "seeded": true,
-   "updated": "2026-12-04T08:03:12+00:00",
-   "count": 2201,
+   "updated": "2026-12-04T09:32:26+00:00",
+   "count": 2200,
    "ids": [
     "sj:00620949-7bbd-4342-a515-87e57990c860",
     "sj:00c861f1-fd31-484a-b291-99b763f24e3c",
@@ -729,7 +729,6 @@
     "txt:1b3fc7cedb2ed5a4",
     "txt:1b4ce8d2c44f6909",
     "txt:1b740c08bff839c2",
-    "txt:1bafa98ed2e77f8b",
     "txt:1bb58d4b77523c33",
     "txt:1bd6b18f6c880392",
     "txt:1bda24b1bc95f76a",
