@@ -3,7 +3,7 @@
  "sources": {
   "simplify": {
    "seeded": true,
-   "updated": "2026-12-30T03:02:34+00:00",
+   "updated": "2026-12-30T07:12:57+00:00",
    "count": 2246,
    "ids": [
     "sj:00620949-7bbd-4342-a515-87e57990c860",
@@ -522,7 +522,6 @@
     "sj:cd9d19c7-f330-48bf-9f7d-7595a948d952",
     "sj:ce4b0306-3a42-44c1-8789-44f4d7ba9f45",
     "sj:ce933a53-ef90-4535-b521-39c440a0476b",
-    "sj:cfc6f441-d93a-423b-bf14-b3f6c86a7d95",
     "sj:d002057b-9dd3-4606-8234-9daf9897a820",
     "sj:d035f031-de18-4ded-a961-d262f70c022e",
     "sj:d07ef26a-a384-4037-8679-db8b775437c3",
@@ -2032,6 +2031,7 @@
     "txt:df2f164dcf55749e",
     "txt:df30a7baad0fdfa3",
     "txt:df55dbcaca9d8a46",
+    "txt:df6eae54440ddf2c",
     "txt:df8d3dce44ddfbf7",
     "txt:dfea0c6d9c820bc8",
     "txt:e011535f4e482ea9",
